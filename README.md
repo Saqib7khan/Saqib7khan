@@ -1,20 +1,129 @@
-<h1 align="center">Hi 👋, I'm Saqib Khan</h1>
-<h3 align="center">A passionate Full Stack developer</h3>
+<div align="center">
 
-<img align="right" alt="coding" width="380" src="https://media.tenor.com/Ug6cbVA1ZsMAAAAd/developer.gif">
+# Hi there, I'm Mohd Saqib Khan 👋
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/saqibkhan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="saqibkhan" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/saqib-khan-0070sk33515/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/saqib-khan-0070sk33515/" height="30" width="40" /></a>
-<a href="https://medium.com/@mohdsaqibkhan379" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@mohdsaqibkhan379" height="30" width="40" /></a>
-</p>
+### Full-Stack Developer | Building Intelligent SaaS & AI Tools
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<a href="https://linkedin.com/in/saqib-khan-0070sk33515/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:mohdsaqib.khan715@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://personal-portfolio-nine-alpha-50.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/Saqib7khan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=saqib7khan&show_icons=true&locale=en&layout=compact" alt="saqib7khan" /></p>
+<br/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=saqib7khan&show_icons=true&locale=en" alt="saqib7khan" /></p>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Final+Year+CSE+Student+(2022%E2%80%932026);Full-Stack+Web+Developer;Passionate+about+AI-powered+tools;Building+scalable+SaaS+applications" alt="Typing SVG" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=saqib7khan&" alt="saqib7khan" /></p>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Dedicated and proactive Computer Science student with hands-on experience in full-stack web development. I am deeply passionate about bridging the gap between complex engineering problems and intuitive user experiences. My focus lies in building scalable applications, integrating agentic AI into functional developer tools, and designing robust software products from the ground up.
+
+- 🎓 **Education:** Final Year Computer Science Engineering Student (2022–2026)
+- 🎯 **Current Focus:** Expanding expertise in distributed systems, advanced Next.js patterns, and AI model integration.
+- 💡 **Architecture Mindset:** Emphasizing secure multi-tenant SaaS architecture, scalable database schema design, and modular API design.
+
+---
+
+## 🛠️ Technical Arsenal
+
+### Languages & Core
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+
+### Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Infrastructure & Tools
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 ResMind – Agentic AI Resume Architect</h3>
+      <p>A full-stack agentic AI application that autonomously rewrites and reformats resumes based on job descriptions.</p>
+      <b>Tech:</b> <code>Next.js 15</code> <code>Supabase</code> <code>TypeScript</code> <code>OpenAI API</code><br/><br/>
+      <ul>
+        <li>AI-powered resume rewriting with split-screen generative editor</li>
+        <li>Secure multi-tenant architecture with RBAC and Supabase RLS</li>
+        <li>Automated AI JSON to formatted PDF generation</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔬 AI Livestock Disease Surveillance</h3>
+      <p><i>(Research Project)</i> Exploring AI and sensor data to detect livestock diseases early, particularly Foot and Mouth Disease (FMD).</p>
+      <b>Focus:</b> <code>AI/ML</code> <code>Sensor Data</code> <code>Behavioral Patterns</code><br/><br/>
+      <ul>
+        <li>Analyzes temperature, motion, and behavior patterns</li>
+        <li>Aims to improve automated disease detection for farmers</li>
+        <li>Designed to mitigate economic losses through early intervention</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✍️ Wordsmith – AI Writing Assistant</h3>
+      <p>Intelligent writing assistant designed to enhance text quality through automated corrections and suggestions.</p>
+      <b>Tech:</b> <code>Python</code> <code>JavaScript</code> <code>HTML/CSS</code><br/><br/>
+      <ul>
+        <li>Real-time spelling correction and typo fixing</li>
+        <li>Context-aware text improvement suggestions</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Production Portfolio Website</h3>
+      <p>SEO-optimized developer portfolio engineered for high performance and visual storytelling.</p>
+      <b>Tech:</b> <code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Framer Motion</code><br/><br/>
+      <ul>
+        <li>Advanced fluid animations using Framer Motion and Lenis</li>
+        <li>Integrated server contact API for direct communication</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+> **Also built:** A GUI-based **Note Taking Application** using Python, Tkinter, and MySQL for secure, authenticated local note management.
+
+---
+
+## ⚙️ Engineering Interests & Architecture Mindset
+
+My development philosophy centers around building software that is not only functional but highly scalable and maintainable. I am constantly exploring:
+
+- 🤖 **AI-Powered Software:** Leveraging LLMs and agentic workflows to automate complex user tasks.
+- 🏢 **SaaS Systems:** Designing secure, multi-tenant architectures with strict data isolation.
+- 🌍 **Scalable Web Architectures:** Implementing modern rendering paradigms (SSR/SSG) and robust API endpoints.
+- 🛠️ **Developer Tools:** Creating utilities that enhance developer experience and streamline workflows.
+
+---
+
+## 📊 GitHub Analytics Dashboard
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Saqib7khan&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=3B82F6&text_color=A6A6A6&bg_color=0D1117" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saqib7khan&theme=transparent&hide_border=true&title_color=3B82F6&text_color=A6A6A6&icon_color=3B82F6&background=0D1117" width="48%" alt="GitHub Streak" />
+</div>
+<br/>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saqib7khan&layout=compact&theme=transparent&hide_border=true&title_color=3B82F6&text_color=A6A6A6&bg_color=0D1117" width="60%" alt="Top Languages" />
+</div>

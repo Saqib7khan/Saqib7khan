@@ -11,7 +11,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Software+Engineer+(2022%E2%80%932026);Full-Stack+Web+Developer;Passionate+about+AI-powered+tools;Building+scalable+SaaS+applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Software+Engineer;Full-Stack+Web+Developer;Passionate+about+AI-powered+tools;Building+scalable+SaaS+applications" alt="Typing SVG" />
 
 </div>
 
